@@ -27,6 +27,15 @@ Free and open source (GPL) · Blender 4.2+ · Windows, macOS, Linux
 
 **Easy to start.** Six starter scenes build a working example of each tool in a new scene, and a pie menu (**Shift + Alt + M**) creates any tool from the viewport. Switch tools you don't need off in Preferences.
 
+## Gallery
+
+<p>
+<img src="media/slide_01.png" width="24%"> <img src="media/slide_02.png" width="24%"> <img src="media/slide_03.png" width="24%"> <img src="media/slide_04.png" width="24%">
+<img src="media/slide_05.png" width="24%"> <img src="media/slide_06.png" width="24%"> <img src="media/slide_07.png" width="24%"> <img src="media/slide_08.png" width="24%">
+</p>
+
+<img src="media/story.png" width="32%">
+
 ## Install
 
 1. Download `Motion_Forge_v1.0.0.zip` from the [latest release](https://github.com/graphteam-dev/Motion-Forge/releases/latest). **Don't unzip it.**
