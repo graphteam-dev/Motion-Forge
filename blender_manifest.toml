@@ -1,0 +1,24 @@
+schema_version = "1.0.0"
+
+id = "motion_forge"
+version = "1.0.0"
+name = "Motion Forge"
+tagline = "Cloner, loft, linker, tags, takes and After Effects bridge"
+maintainer = "Graph Team <graph.support@gmail.com>"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-2.0-or-later",
+]
+
+[permissions]
+files = "Save presets, render output and After Effects scripts"
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "._*",
+  ".DS_Store",
+]
