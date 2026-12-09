@@ -1,7 +1,7 @@
 schema_version = "1.0.0"
 
 id = "motion_forge"
-version = "1.0.0"
+version = "1.0.1"
 name = "Motion Forge"
 tagline = "Cloner, loft, linker, tags, takes and After Effects bridge"
 maintainer = "Graph Team <graph.support@gmail.com>"

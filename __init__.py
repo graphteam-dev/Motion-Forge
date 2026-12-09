@@ -16,7 +16,7 @@ import bpy
 import bpy.utils.previews
 from bpy.props import BoolProperty, EnumProperty, StringProperty
 
-ADDON_VERSION = (1, 0, 0)
+ADDON_VERSION = (1, 0, 1)
 
 # (key, label, description, icon). The order sets the panel order in the sidebar.
 MODULES = (

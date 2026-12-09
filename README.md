@@ -38,7 +38,7 @@ Free and open source (GPL) · Blender 4.2+ · Windows, macOS, Linux
 
 ## Install
 
-1. Download `Motion_Forge_v1.0.0.zip` from the [latest release](https://github.com/graphteam-dev/Motion-Forge/releases/latest). **Don't unzip it.**
+1. Download `Motion_Forge_v1.0.1.zip` from the [latest release](https://github.com/graphteam-dev/Motion-Forge/releases/latest). **Don't unzip it.**
 2. In Blender: **Edit › Preferences › Get Extensions › ⌄ (top right) › Install from Disk…**
 3. Choose the ZIP. Press **N** in the 3D Viewport and open the **Motion Forge** tab.
 

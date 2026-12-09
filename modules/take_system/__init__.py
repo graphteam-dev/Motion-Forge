@@ -1130,11 +1130,11 @@ class TAKE_PG_ToolOverride(PropertyGroup):
 
 # Newer Blender versions warn about "//" paths unless the property opts in;
 # Blender 4.2 does not know the option yet.
-try:
-    StringProperty(options={"PATH_SUPPORTS_BLEND_RELATIVE"})
-    _PATH_OPTIONS = {"PATH_SUPPORTS_BLEND_RELATIVE"}
-except TypeError:
-    _PATH_OPTIONS = set()
+_PATH_OPTIONS = (
+    {"PATH_SUPPORTS_BLEND_RELATIVE"}
+    if "is_path_supports_blend_relative" in bpy.types.Property.bl_rna.properties
+    else set()
+)
 
 
 class TAKE_PG_TakeItem(PropertyGroup):
