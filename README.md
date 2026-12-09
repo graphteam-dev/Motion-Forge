@@ -46,6 +46,22 @@ The full user guide (PDF) is included in the release.
 
 Coming from the separate Graph Team add-ons (Procedural Cloner, Parametric Loft, Visual Parameter Linker, Object Tags, Take System, After Effects 3D Bridge)? Uninstall them first. Your saved .blend files keep working.
 
+## Get updates
+
+**In Blender:** add this link once, and Blender can tell you when there's a new version of Motion Forge.
+
+```
+https://graphteam-dev.github.io/addons/index.json
+```
+
+1. In **Edit › Preferences › Get Extensions**, open **Repositories** (top right), click **+** and choose **Add Remote Repository**.
+2. Paste the link, turn on **Check for Updates on Startup** and click **Create**.
+3. Install Motion Forge from the list. If you installed it from a ZIP before, uninstall that version first. Uninstalling deletes your saved Motion Forge presets.
+
+[More help](https://graphteam-dev.github.io/addons/)
+
+**On GitHub:** click **Watch › Custom › Releases** at the top of this page to be notified about new versions.
+
 ## Free forever
 
 **Motion Forge is free, and always will be.** If you paid for it, you didn't need to: the official version is [free here](https://github.com/graphteam-dev/Motion-Forge/releases/latest).
